@@ -1,0 +1,8 @@
+rootProject.name = 'backend'
+include('config')
+include('users')
+include('auth')
+include('gateway')
+include('eureka')
+include('notification')
+include('crud-senasoft')
